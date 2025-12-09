@@ -10,6 +10,7 @@ android {
      * just generally be consistent with targetSdk.
      */
     compileSdk = 32
+    namespace = "crazyboyfeng.accSettings"
     defaultConfig {
         applicationId = "crazyboyfeng.accSettings"
         minSdk = 14
